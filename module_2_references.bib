@@ -1,0 +1,462 @@
+% Module 2: The Rise of the LLM Agent - Bibliography
+% Generated from module_2_structured_plan.md citations
+% Note: Some citations are blog posts or journal articles without arXiv versions (flagged in comments)
+
+% ============================================
+% Part A: Anatomy of an Agent
+% ============================================
+
+% Slide 1: LLM Agent Overview
+@article{sumers2024coala,
+  title={Cognitive Architectures for Language Agents},
+  author={Sumers, Theodore R. and Yao, Shunyu and Narasimhan, Karthik and Griffiths, Thomas L.},
+  journal={Transactions on Machine Learning Research},
+  year={2024},
+  eprint={2309.02427},
+  archivePrefix={arXiv},
+  primaryClass={cs.AI},
+  url={https://arxiv.org/abs/2309.02427}
+}
+
+% FLAG: Blog post, not academic paper
+@misc{weng2023llmagent,
+  title={LLM Powered Autonomous Agents},
+  author={Weng, Lilian},
+  year={2023},
+  howpublished={\url{https://lilianweng.github.io/posts/2023-06-23-agent/}},
+  note={Blog post - not an academic paper}
+}
+
+% Slide 2: Chain-of-Thought
+@inproceedings{wei2022cot,
+  title={Chain-of-Thought Prompting Elicits Reasoning in Large Language Models},
+  author={Wei, Jason and Wang, Xuezhi and Schuurmans, Dale and Bosma, Maarten and Ichter, Brian and Xia, Fei and Chi, Ed and Le, Quoc and Zhou, Denny},
+  booktitle={Advances in Neural Information Processing Systems (NeurIPS)},
+  year={2022},
+  eprint={2201.11903},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL},
+  url={https://arxiv.org/abs/2201.11903}
+}
+
+@inproceedings{kojima2022zeroshotcot,
+  title={Large Language Models are Zero-Shot Reasoners},
+  author={Kojima, Takeshi and Gu, Shixiang Shane and Reid, Machel and Matsuo, Yutaka and Iwasawa, Yusuke},
+  booktitle={Advances in Neural Information Processing Systems (NeurIPS)},
+  year={2022},
+  eprint={2205.11916},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL},
+  url={https://arxiv.org/abs/2205.11916}
+}
+
+@article{qwen2024math,
+  title={Qwen2.5-Math Technical Report: Toward Mathematical Expert Model via Self-Improvement},
+  author={{Qwen Team}},
+  journal={arXiv preprint},
+  year={2024},
+  eprint={2409.12122},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL},
+  url={https://arxiv.org/abs/2409.12122}
+}
+
+% Slide 3: Reflection
+@article{deepseek2025r1,
+  title={DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning},
+  author={{DeepSeek-AI}},
+  journal={Nature},
+  year={2025},
+  eprint={2501.12948},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL},
+  url={https://arxiv.org/abs/2501.12948}
+}
+
+@inproceedings{huang2024selfcorrect,
+  title={Large Language Models Cannot Self-Correct Reasoning Yet},
+  author={Huang, Jie and Chen, Xinyun and Mishra, Swaroop and Zheng, Huaixiu Steven and Yu, Adams Wei and Song, Xinying and Zhou, Denny},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2024},
+  eprint={2310.01798},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL},
+  url={https://arxiv.org/abs/2310.01798}
+}
+
+% Slide 4: Subgoal Decomposition
+@inproceedings{zhou2023leasttomost,
+  title={Least-to-Most Prompting Enables Complex Reasoning in Large Language Models},
+  author={Zhou, Denny and Sch{\"a}rli, Nathanael and Hou, Le and Wei, Jason and Scales, Nathan and Wang, Xuezhi and Schuurmans, Dale and Cui, Claire and Bousquet, Olivier and Le, Quoc and Chi, Ed},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2023},
+  eprint={2205.10625},
+  archivePrefix={arXiv},
+  primaryClass={cs.AI},
+  url={https://arxiv.org/abs/2205.10625}
+}
+
+% FLAG: DeepMind blog post / Nature 2025 paper for AlphaProof
+% AlphaGeometry 2 has arXiv version
+@misc{deepmind2024alphaproof,
+  title={AI Solves IMO Problems at Silver Medal Level},
+  author={{DeepMind}},
+  year={2024},
+  howpublished={\url{https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/}},
+  note={Blog post. Full paper published in Nature 2025}
+}
+
+@article{trinh2025alphageometry2,
+  title={Solving Olympiad Geometry without Human Demonstrations},
+  author={Trinh, Trieu H. and Wu, Yuhuai and Le, Quoc V. and He, He and Luong, Thang},
+  journal={arXiv preprint},
+  year={2025},
+  eprint={2502.03544},
+  archivePrefix={arXiv},
+  primaryClass={cs.AI},
+  url={https://arxiv.org/abs/2502.03544}
+}
+
+@article{feng2024alphazero,
+  title={AlphaZero-like Tree-Search can Guide Large Language Model Decoding and Training},
+  author={Feng, Xidong and Wan, Ziyu and Wen, Muning and McAleer, Stephen Marcus and Wen, Ying and Zhang, Weinan and Wang, Jun},
+  journal={arXiv preprint},
+  year={2024},
+  eprint={2309.17179},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL},
+  url={https://arxiv.org/abs/2309.17179}
+}
+
+% Slide 5: Tool Calling
+@inproceedings{yao2023react,
+  title={ReAct: Synergizing Reasoning and Acting in Language Models},
+  author={Yao, Shunyu and Zhao, Jeffrey and Yu, Dian and Du, Nan and Shafran, Izhak and Narasimhan, Karthik and Cao, Yuan},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2023},
+  eprint={2210.03629},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL},
+  url={https://arxiv.org/abs/2210.03629}
+}
+
+@article{willard2023outlines,
+  title={Efficient Guided Generation for Large Language Models},
+  author={Willard, Brandon T. and Louf, R{\'e}mi},
+  journal={arXiv preprint},
+  year={2023},
+  eprint={2307.09702},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL},
+  url={https://arxiv.org/abs/2307.09702}
+}
+
+@article{tam2024structuredoutput,
+  title={Let Me Speak Freely? A Study on the Impact of Format Restrictions on Performance of Large Language Models},
+  author={Tam, Zhi Rui and Wu, Cheng-Kuang and Tsai, Yi-Lin and Lin, Chieh-Yen and Lee, Hung-yi and Chen, Yun-Nung},
+  journal={arXiv preprint},
+  year={2024},
+  eprint={2408.02442},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL},
+  url={https://arxiv.org/abs/2408.02442}
+}
+
+% Slide 6: Program Synthesis
+@inproceedings{wang2024codeact,
+  title={Executable Code Actions Elicit Better LLM Agents},
+  author={Wang, Xingyao and Chen, Yangyi and Yuan, Lifan and Zhang, Yizhe and Li, Yunzhu and Peng, Hao and Ji, Heng},
+  booktitle={International Conference on Machine Learning (ICML)},
+  year={2024},
+  eprint={2402.01030},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL},
+  url={https://arxiv.org/abs/2402.01030}
+}
+
+@article{yang2024sweagent,
+  title={SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering},
+  author={Yang, John and Jimenez, Carlos E. and Wettig, Alexander and Lieret, Kilian and Yao, Shunyu and Narasimhan, Karthik and Press, Ofir},
+  journal={arXiv preprint},
+  year={2024},
+  eprint={2405.15793},
+  archivePrefix={arXiv},
+  primaryClass={cs.SE},
+  url={https://arxiv.org/abs/2405.15793}
+}
+
+@inproceedings{xia2025agentless,
+  title={Agentless: Demystifying LLM-based Software Engineering Agents},
+  author={Xia, Chunqiu Steven and Deng, Yinlin and Dunn, Soren and Zhang, Lingming},
+  booktitle={ACM SIGSOFT Foundations of Software Engineering (FSE)},
+  year={2025},
+  eprint={2407.01489},
+  archivePrefix={arXiv},
+  primaryClass={cs.SE},
+  url={https://arxiv.org/abs/2407.01489}
+}
+
+% Slide 7: Agents as Tools
+@inproceedings{hong2024metagpt,
+  title={MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework},
+  author={Hong, Sirui and Zheng, Mingchen and Chen, Jonathan and Cheng, Yuheng and Wang, Jinlin and Zhang, Ceyao and Wang, Zili and Yau, Steven Ka Shing and Lin, Zijuan and Zhou, Liyang and Ran, Chenyu and Xiao, Lingfeng and Wu, Chenglin and Schmidhuber, J{\"u}rgen},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2024},
+  eprint={2308.00352},
+  archivePrefix={arXiv},
+  primaryClass={cs.AI},
+  url={https://arxiv.org/abs/2308.00352}
+}
+
+@inproceedings{shen2023hugginggpt,
+  title={HuggingGPT: Solving AI Tasks with ChatGPT and its Friends in Hugging Face},
+  author={Shen, Yongliang and Song, Kaitao and Tan, Xu and Li, Dongsheng and Lu, Weiming and Zhuang, Yueting},
+  booktitle={Advances in Neural Information Processing Systems (NeurIPS)},
+  year={2023},
+  eprint={2303.17580},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL},
+  url={https://arxiv.org/abs/2303.17580}
+}
+
+% Slide 8: Memory Types
+@inproceedings{park2023generativeagents,
+  title={Generative Agents: Interactive Simulacra of Human Behavior},
+  author={Park, Joon Sung and O'Brien, Joseph C. and Cai, Carrie J. and Morris, Meredith Ringel and Liang, Percy and Bernstein, Michael S.},
+  booktitle={ACM Symposium on User Interface Software and Technology (UIST)},
+  year={2023},
+  eprint={2304.03442},
+  archivePrefix={arXiv},
+  primaryClass={cs.HC},
+  url={https://arxiv.org/abs/2304.03442}
+}
+
+% FLAG: Classic cognitive science reference - book chapter, no arXiv
+@incollection{tulving1972episodic,
+  title={Episodic and Semantic Memory},
+  author={Tulving, Endel},
+  booktitle={Organization of Memory},
+  editor={Tulving, Endel and Donaldson, Wayne},
+  pages={381--403},
+  year={1972},
+  publisher={Academic Press},
+  address={New York},
+  note={Classic cognitive science reference - no arXiv available}
+}
+
+% Slide 9: Memory Management
+@article{gutierrez2024hipporag,
+  title={HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models},
+  author={Guti{\'e}rrez, Bernal Jim{\'e}nez and Shu, Yiheng and Gu, Yu and Yasunaga, Michihiro and Su, Yu},
+  journal={arXiv preprint},
+  year={2024},
+  eprint={2405.14831},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL},
+  url={https://arxiv.org/abs/2405.14831}
+}
+
+@article{packer2024memgpt,
+  title={MemGPT: Towards LLMs as Operating Systems},
+  author={Packer, Charles and Wooders, Sarah and Lin, Kevin and Fang, Vivian and Patil, Shishir G. and Stoica, Ion and Gonzalez, Joseph E.},
+  journal={arXiv preprint},
+  year={2024},
+  eprint={2310.08560},
+  archivePrefix={arXiv},
+  primaryClass={cs.AI},
+  url={https://arxiv.org/abs/2310.08560}
+}
+
+@inproceedings{chevalier2023autocompressors,
+  title={Adapting Language Models to Compress Contexts},
+  author={Chevalier, Alexis and Wettig, Alexander and Ajber, Anirudh and Chen, Danqi},
+  booktitle={Conference on Empirical Methods in Natural Language Processing (EMNLP)},
+  year={2023},
+  eprint={2305.14788},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL},
+  url={https://arxiv.org/abs/2305.14788}
+}
+
+% ============================================
+% Part A: Open Problems
+% ============================================
+
+% Slide 10: Planning Under Uncertainty
+@inproceedings{zhou2024lats,
+  title={Language Agent Tree Search Unifies Reasoning, Acting, and Planning in Language Models},
+  author={Zhou, Andy and Yan, Kai and Shlapentokh-Rothman, Michal and Wang, Haohan and Wang, Yu-Xiong},
+  booktitle={International Conference on Machine Learning (ICML)},
+  year={2024},
+  eprint={2310.04406},
+  archivePrefix={arXiv},
+  primaryClass={cs.AI},
+  url={https://arxiv.org/abs/2310.04406}
+}
+
+% FLAG: Journal article, no arXiv - Machine Learning journal
+@article{auer2002ucb,
+  title={Finite-time Analysis of the Multiarmed Bandit Problem},
+  author={Auer, Peter and Cesa-Bianchi, Nicol{\`o} and Fischer, Paul},
+  journal={Machine Learning},
+  volume={47},
+  number={2-3},
+  pages={235--256},
+  year={2002},
+  publisher={Springer},
+  doi={10.1023/A:1013689704352},
+  note={Classic bandit paper - no arXiv available}
+}
+
+% FLAG: Journal article, no arXiv - Artificial Intelligence journal
+@article{kaelbling1998pomdp,
+  title={Planning and Acting in Partially Observable Stochastic Domains},
+  author={Kaelbling, Leslie Pack and Littman, Michael L. and Cassandra, Anthony R.},
+  journal={Artificial Intelligence},
+  volume={101},
+  number={1-2},
+  pages={99--134},
+  year={1998},
+  publisher={Elsevier},
+  doi={10.1016/S0004-3702(98)00023-X},
+  note={Foundational POMDP paper - no arXiv available}
+}
+
+% Slide 11: Continual Learning
+@article{zheng2025lifelonglearning,
+  title={Lifelong Learning of Large Language Model based Agents: A Roadmap},
+  author={Zheng, Junhao and Shi, Hechang and Yu, Yiwei and Zhang, Wenxin and Zhang, Rongrong and Guo, Wei and Chen, Xu},
+  journal={arXiv preprint},
+  year={2025},
+  eprint={2501.07278},
+  archivePrefix={arXiv},
+  primaryClass={cs.AI},
+  url={https://arxiv.org/abs/2501.07278}
+}
+
+% FLAG: PNAS journal article, no arXiv
+@article{kirkpatrick2017ewc,
+  title={Overcoming Catastrophic Forgetting in Neural Networks},
+  author={Kirkpatrick, James and Pascanu, Razvan and Rabinowitz, Neil and Veness, Joel and Desjardins, Guillaume and Rusu, Andrei A. and Milan, Kieran and Quan, John and Ramalho, Tiago and Grabska-Barwinska, Agnieszka and Hassabis, Demis and Clopath, Claudia and Kumaran, Dharshan and Hadsell, Raia},
+  journal={Proceedings of the National Academy of Sciences},
+  volume={114},
+  number={13},
+  pages={3521--3526},
+  year={2017},
+  publisher={National Academy of Sciences},
+  doi={10.1073/pnas.1611835114},
+  note={EWC paper - no arXiv available, published in PNAS}
+}
+
+% FLAG: Journal article, no arXiv - Artificial Intelligence journal
+@article{silver2021reward,
+  title={Reward is Enough},
+  author={Silver, David and Singh, Satinder and Precup, Doina and Sutton, Richard S.},
+  journal={Artificial Intelligence},
+  volume={299},
+  pages={103535},
+  year={2021},
+  publisher={Elsevier},
+  doi={10.1016/j.artint.2021.103535},
+  note={Journal article - no arXiv available}
+}
+
+% Slide 12: Alignment
+@inproceedings{rafailov2023dpo,
+  title={Direct Preference Optimization: Your Language Model Is Secretly a Reward Model},
+  author={Rafailov, Rafael and Sharma, Archit and Mitchell, Eric and Ermon, Stefano and Manning, Christopher D. and Finn, Chelsea},
+  booktitle={Advances in Neural Information Processing Systems (NeurIPS)},
+  year={2023},
+  eprint={2305.18290},
+  archivePrefix={arXiv},
+  primaryClass={cs.LG},
+  url={https://arxiv.org/abs/2305.18290}
+}
+
+@article{arcane2024,
+  title={ARCANE: Automated Refinement and Calibration of Agents through Natural-language Evolution},
+  author={{ARCANE Team}},
+  journal={arXiv preprint},
+  year={2024},
+  eprint={2512.06196},
+  archivePrefix={arXiv},
+  primaryClass={cs.AI},
+  url={https://arxiv.org/abs/2512.06196},
+  note={Constitutional AI with rubrics}
+}
+
+% Slide 13: Scaffold Design & Eval Loops
+% FLAG: Blog post, not academic paper
+@misc{husain2024evals,
+  title={Your AI Product Needs Evals},
+  author={Husain, Hamel},
+  year={2024},
+  howpublished={\url{https://hamel.dev/blog/posts/evals/}},
+  note={Blog post - not an academic paper}
+}
+
+% FLAG: O'Reilly article / blog, not academic paper
+@misc{yan2024buildingllms,
+  title={What We Learned from a Year of Building with LLMs},
+  author={Yan, Eugene and Bischof, Bryan and Frye, Charles and Husain, Hamel and Liu, Jason and Shankar, Shreya},
+  year={2024},
+  howpublished={\url{https://www.oreilly.com/radar/what-we-learned-from-a-year-of-building-with-llms-part-i/}},
+  note={O'Reilly article - not an academic paper}
+}
+
+@article{suzgun2024metaprompting,
+  title={Meta-Prompting: Enhancing Language Models with Task-Agnostic Scaffolding},
+  author={Suzgun, Mirac and Kalai, Adam Tauman},
+  journal={arXiv preprint},
+  year={2024},
+  eprint={2401.12954},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL},
+  url={https://arxiv.org/abs/2401.12954}
+}
+
+% ============================================
+% References Table (from end of document)
+% ============================================
+
+% Already included above: LATS (zhou2024lats)
+
+@article{untitled2025,
+  title={Untitled Reference},
+  author={Unknown},
+  journal={arXiv preprint},
+  year={2025},
+  eprint={2510.02557},
+  archivePrefix={arXiv},
+  url={https://arxiv.org/abs/2510.02557},
+  note={Title unknown from original document - verify this reference}
+}
+
+@article{alphazero2024treesearch,
+  title={AlphaZero-like Tree-Search for LLMs},
+  author={Unknown},
+  journal={arXiv preprint},
+  year={2024},
+  eprint={2512.24601},
+  archivePrefix={arXiv},
+  url={https://arxiv.org/abs/2512.24601},
+  note={Verify this reference - may be incorrect arXiv ID}
+}
+
+% FLAG: Blog post
+@misc{onpolicydistillation,
+  title={On-Policy Distillation},
+  author={{Thinking Machines}},
+  year={2024},
+  howpublished={\url{https://thinkingmachines.ai/blog/on-policy-distillation/}},
+  note={Blog post - not an academic paper}
+}
+
+% FLAG: Tutorial documentation
+@misc{torchforge2024tutorial,
+  title={TorchForge Zero-to-Forge Tutorial: RL and Forge Fundamentals},
+  author={{Meta PyTorch Team}},
+  year={2024},
+  howpublished={\url{https://meta-pytorch.org/torchforge/main/tutorials/zero-to-forge/1_RL_and_Forge_Fundamentals.html}},
+  note={Tutorial documentation - not an academic paper}
+}
